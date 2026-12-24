@@ -35,7 +35,7 @@ It helps most when two or more shots have to cut together, or when one shot keep
 
 The kit is 10 pages, as an editable PowerPoint file and a print-ready PDF.
 
-**[Buy the full kit for $5](https://www.paypal.com/ncp/payment/6AC2CG87HH3TE)** (PayPal or card)
+**[Buy on itch.io for $5](https://blademakesgames.itch.io/camera-move-sheet)** (download right after you pay) or **[pay with PayPal or card](https://www.paypal.com/ncp/payment/6AC2CG87HH3TE)** (files arrive by email)
 
 ## Before you buy
 
@@ -46,7 +46,7 @@ The kit is 10 pages, as an editable PowerPoint file and a print-ready PDF.
 
 ## Delivery, refunds and use
 
-- **Delivery:** I send the files by hand to your PayPal email address, within 24 hours. If you want them sent somewhere else, add that address in the payment note.
+- **Delivery:** On itch.io you download the files right after paying. If you pay with the PayPal link, they are emailed automatically to your PayPal address. This usually takes a few hours, but please allow up to 24. If you want them sent somewhere else, add that address in the payment note.
 - **Refunds:** Ask within 7 days of buying and I'll refund you. You don't need to give a reason.
 - **Use:** You can use the kit in personal and commercial projects. Please don't resell it or share the files.
 
