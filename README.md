@@ -58,4 +58,4 @@ The kit is 10 pages, as an editable PowerPoint file and a print-ready PDF.
 
 *Example footage was generated with an AI video model. The kit was made with help from Claude.*
 
-More from me: [AI Video to Game Sprites](https://blademakesgames.itch.io/ai-video-to-game-sprites), prompts and a script that turn AI video clips into 2D character sprites ($9, with a free sample).
+More from me: [AI Video to Game Sprites](https://blademakesgames.itch.io/ai-video-to-game-sprites), a browser tool that turns AI video clips into 2D character sprites and a Godot scene. Nothing to install ($9, with a free version).
